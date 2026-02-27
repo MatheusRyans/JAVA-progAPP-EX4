@@ -4,7 +4,11 @@ public class Aluno {
     private String matricula;
     private int age;
 
-    public Aluno() {
+    public Aluno(){
+
+    }
+
+    public Aluno(String name, int age, String matricula) {
         this.name = name;
         this.age = age;
         this.matricula =matricula;
